@@ -1,0 +1,4 @@
+# Artefatos de compilação (gerados por make)
+*.o
+/dwm
+/slstatus/slstatus
